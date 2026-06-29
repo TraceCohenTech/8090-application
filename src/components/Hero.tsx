@@ -25,7 +25,7 @@ export default function Hero() {
             >
               <div className="w-1.5 h-1.5 rounded-full bg-brand-blue" />
               <span className="text-[11px] font-semibold tracking-[0.12em] uppercase text-brand-slate">
-                Strategic Communications Brief
+                Application to Join 8090
               </span>
             </motion.div>
 
@@ -33,17 +33,18 @@ export default function Hero() {
               custom={1} initial="hidden" animate="visible" variants={fadeUp}
               className="font-editorial text-[2.5rem] md:text-[3.25rem] lg:text-[3.75rem] leading-[1.08] tracking-[-0.025em] text-brand-black mb-5"
             >
-              <span className="whitespace-nowrap">8090&rsquo;s biggest</span>{" "}
-              <span className="italic bg-gradient-to-r from-brand-blue to-brand-cyan bg-clip-text text-transparent whitespace-nowrap">untold story.</span>
+              <span className="whitespace-nowrap">I build with AI</span>{" "}
+              <span className="italic bg-gradient-to-r from-brand-blue to-brand-cyan bg-clip-text text-transparent whitespace-nowrap">every single day.</span>
             </motion.h1>
 
             <motion.p
               custom={2} initial="hidden" animate="visible" variants={fadeUp}
               className="text-[17px] md:text-lg text-brand-slate leading-relaxed max-w-[28rem] mb-8"
             >
-              8090 isn&rsquo;t just another AI dev tool. It&rsquo;s the control plane for
-              how regulated enterprises will build all of their software. That story
-              deserves to be told at the scale of the ambition.
+              I&rsquo;m an operator who uses Claude Code to ship production apps,
+              build dashboards, run marketing, and grow audiences. 8090 is building
+              the platform I wish existed for every enterprise. I want to help
+              take it to market.
             </motion.p>
 
             <motion.div
@@ -51,19 +52,19 @@ export default function Hero() {
               className="flex flex-wrap gap-3"
             >
               <a
-                href="#market"
+                href="#what-i-do"
                 className="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-black text-white text-sm font-medium rounded-full hover:bg-brand-black/90 transition-all duration-200 shadow-[0_1px_2px_rgba(0,0,0,0.1)]"
               >
-                See the opportunity
+                See what I build
                 <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
                   <path d="M6 1v10m0 0l4-4m-4 4L2 7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
                 </svg>
               </a>
               <a
-                href="#depth"
+                href="#why-8090"
                 className="inline-flex items-center gap-2 px-5 py-2.5 border border-brand-border text-brand-black text-sm font-medium rounded-full hover:border-brand-slate/30 hover:bg-white transition-all duration-200"
               >
-                Explore the depth
+                Why 8090
               </a>
             </motion.div>
           </div>

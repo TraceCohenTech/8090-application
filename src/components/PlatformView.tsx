@@ -4,33 +4,33 @@ import { motion } from "framer-motion";
 
 const layers = [
   {
-    action: "Define",
-    desc: "Business intent in plain language",
-    products: ["Requirements", "Knowledge Graph", "Specs"],
+    action: "Production Apps",
+    desc: "Full-stack Next.js + Vercel",
+    products: ["Dashboards", "Data Tools", "Landing Pages"],
     color: "#3B82F6",
   },
   {
-    action: "Design",
-    desc: "Architecture and system planning",
-    products: ["System Design", "Data Models", "APIs"],
+    action: "Content Engine",
+    desc: "Automated publishing pipeline",
+    products: ["Blog Posts", "Newsletters", "SEO Pipelines"],
     color: "#06B6D4",
   },
   {
-    action: "Build",
-    desc: "AI-generated production code",
-    products: ["Code Gen", "Agent Orchestration", "CI/CD"],
+    action: "Data & Research",
+    desc: "Scraping, analysis, visualization",
+    products: ["Market Data", "Trend Analysis", "Viral Charts"],
     color: "#10B981",
   },
   {
-    action: "Verify",
-    desc: "Test and validate against intent",
-    products: ["Auto Testing", "Regression", "QA"],
+    action: "Go-to-Market",
+    desc: "Positioning, outreach, growth",
+    products: ["Audience Building", "Social Content", "Outreach"],
     color: "#F59E0B",
   },
   {
-    action: "Govern",
-    desc: "Audit, comply, and document",
-    products: ["Audit Trail", "Compliance", "Documentation"],
+    action: "Ops & Infra",
+    desc: "CI/CD, monitoring, automation",
+    products: ["Vercel Deploy", "GitHub Actions", "Cron Jobs"],
     color: "#0A0A0A",
   },
 ];
@@ -51,13 +51,13 @@ export default function PlatformView() {
           className="mb-10"
         >
           <span className="text-[11px] font-semibold tracking-[0.12em] uppercase text-brand-blue">
-            The Platform
+            My Stack
           </span>
           <h2 className="font-editorial text-[1.75rem] md:text-[2rem] mt-2 tracking-[-0.01em] text-brand-black">
-            What 8090 actually is
+            What I build with Claude Code every week
           </h2>
           <p className="text-brand-slate text-[15px] mt-2 max-w-md">
-            Not another AI coding assistant. A complete operating system for how enterprises will build software.
+            Not experiments. Not side projects. Production systems that serve real users, generate real traffic, and create real value.
           </p>
         </motion.div>
 
@@ -71,7 +71,7 @@ export default function PlatformView() {
               transition={{ delay: i * 0.08, duration: 0.4 }}
               className="group"
             >
-              <div className={`grid grid-cols-[100px,1fr] md:grid-cols-[140px,200px,1fr] items-center px-5 md:px-6 py-4 ${i < layers.length - 1 ? "border-b border-brand-border" : ""} hover:bg-white transition-colors duration-200`}>
+              <div className={`grid grid-cols-[120px,1fr] md:grid-cols-[160px,200px,1fr] items-center px-5 md:px-6 py-4 ${i < layers.length - 1 ? "border-b border-brand-border" : ""} hover:bg-white transition-colors duration-200`}>
                 <div className="flex items-center gap-2.5">
                   <div
                     className="w-2 h-2 rounded-full shrink-0 transition-transform duration-300 group-hover:scale-150"
@@ -118,8 +118,8 @@ export default function PlatformView() {
         >
           <div className="w-0.5 h-14 bg-gradient-to-b from-brand-blue to-brand-cyan rounded-full shrink-0 mt-1" />
           <p className="font-editorial text-lg md:text-xl italic text-brand-black/80 leading-relaxed">
-            Every layer exists. The architecture is already extraordinary.
-            What&rsquo;s missing is making that architecture the story the market sees.
+            This is what one person can do when AI is the co-pilot.
+            Imagine what 8090&rsquo;s Software Factory does for an enterprise team of hundreds.
           </p>
         </motion.div>
       </div>

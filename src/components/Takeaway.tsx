@@ -25,17 +25,17 @@ export default function Takeaway() {
           <div className="w-10 h-0.5 bg-gradient-to-r from-brand-blue to-brand-cyan mx-auto mb-8 rounded-full" />
 
           <h2 className="font-editorial text-[1.75rem] md:text-[2.25rem] lg:text-[2.75rem] leading-[1.2] tracking-[-0.02em] text-brand-black">
-            The product is already revolutionary.{" "}
+            You&rsquo;re not just hiring a resume.{" "}
             <span className="text-brand-slate">
-              The story can be just as big.
+              You&rsquo;re hiring someone who already lives in the world you&rsquo;re building.
             </span>
           </h2>
 
           <p className="mt-6 text-[15px] md:text-base text-brand-slate max-w-xl mx-auto leading-relaxed">
-            8090 has the vision, the product, and the partnerships to define how
-            regulated enterprises build software in the AI era. The opportunity is
-            to communicate less like a dev tool and more like the platform that
-            transforms how business gets done. Because that&rsquo;s what it already is.
+            I build with AI every day. I understand your customers because I am one.
+            I can do product, marketing, sales, biz dev, and comms — not because I&rsquo;ve
+            read about them, but because I&rsquo;ve done them all, amplified by the same
+            kind of tools 8090 is bringing to the enterprise.
           </p>
 
           <div className="w-10 h-0.5 bg-brand-border mx-auto mt-8 rounded-full" />

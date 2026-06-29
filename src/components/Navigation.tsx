@@ -5,13 +5,13 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const sections = [
   { id: "thesis", label: "Thesis" },
-  { id: "market", label: "Market" },
-  { id: "narrative", label: "Narrative" },
-  { id: "platform", label: "Platform" },
-  { id: "depth", label: "Depth" },
-  { id: "evolution", label: "Evolution" },
-  { id: "playbook", label: "Playbook" },
-  { id: "about", label: "About" },
+  { id: "what-i-do", label: "Numbers" },
+  { id: "narrative", label: "Skills" },
+  { id: "platform", label: "Stack" },
+  { id: "depth", label: "Evidence" },
+  { id: "why-8090", label: "Why 8090" },
+  { id: "playbook", label: "Day One" },
+  { id: "about", label: "Contact" },
 ];
 
 export default function Navigation() {

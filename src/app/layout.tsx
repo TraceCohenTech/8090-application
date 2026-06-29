@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "8090's Biggest Opportunity | A Strategic Communications Brief",
-  description: "8090 is redefining how enterprises build software with AI. Here's how to make that story impossible to ignore.",
+  title: "Why I Want to Help Build 8090 | Trace Cohen",
+  description: "I build with AI every day. 8090 is building the platform I wish existed. Here's what I'd bring to the team.",
   openGraph: {
-    title: "8090's Biggest Opportunity",
-    description: "A strategic communications brief: the product is already revolutionary. The narrative can be just as big.",
+    title: "Why I Want to Help Build 8090",
+    description: "An AI-native operator's case for joining the team redefining how enterprises build software.",
   },
 };
 

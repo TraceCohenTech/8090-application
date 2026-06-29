@@ -5,31 +5,31 @@ import { motion } from "framer-motion";
 const opportunities = [
   {
     number: "01",
-    title: "Name and own the category before incumbents do",
+    title: "Be your first customer evangelist",
     description:
-      "ServiceNow, Atlassian, and GitHub will all bolt on AI features and claim the 'AI-native SDLC' space. 8090 has the product depth to define the category first — but only if the narrative moves faster than the competition.",
-    tag: "Positioning",
+      "I already live the AI-native SDLC daily. I can demo Software Factory from a user's perspective, create content around it, and show regulated enterprises what's possible — because I've already experienced the transformation myself.",
+    tag: "Product",
   },
   {
     number: "02",
-    title: "Build the executive content engine",
+    title: "Build the content engine that drives inbound",
     description:
-      "CTOs and CIOs at regulated enterprises need education on what AI-native development looks like in their industry. 8090 can become the authoritative voice through thought leadership, case studies, and a framework that executives adopt as their own.",
-    tag: "Content",
+      "I've built a 400+ post content operation from scratch with AI. I can do the same for 8090 — thought leadership, case studies, data-driven content, SEO, newsletters. Not by hiring an agency. By building the machine myself, with AI, the way 8090's customers should be building software.",
+    tag: "Marketing",
   },
   {
     number: "03",
-    title: "Turn the EY partnership into a narrative weapon",
+    title: "Open doors at the C-suite level",
     description:
-      "A Big Four consulting firm choosing a Series A startup over established platforms is extraordinary signal. That story — told through joint case studies, co-branded content, and speaking engagements — could accelerate enterprise trust faster than any ad campaign.",
-    tag: "Credibility",
+      "After 16 years of angel investing and advising companies through fundraises, pivots, and enterprise sales, I know how to speak CFO, CTO, and COO. I can help 8090 expand beyond dev-tool positioning into the executive conversation where $1M+ deals close.",
+    tag: "Sales",
   },
   {
     number: "04",
-    title: "Make Chamath's vision the brand voice",
+    title: "Tell the $135M story at the scale it deserves",
     description:
-      "Business leaders in the driver's seat. Software that adapts to you, not the other way around. Institutional knowledge that never walks out the door. These aren't product features — they're a worldview. That worldview should be the brand.",
-    tag: "Vision",
+      "Chamath's vision of AI as 'the grand equalizer' is extraordinary. The Series A narrative, the EY partnership, the regulated-industry moat — this is a generational company story. I know how to find the gap between what a company is and what the world understands it to be, then close it.",
+    tag: "Comms",
   },
 ];
 
@@ -49,10 +49,10 @@ export default function Playbook() {
           className="mb-10"
         >
           <span className="text-[11px] font-semibold tracking-[0.12em] uppercase text-brand-blue">
-            The Playbook
+            Day One
           </span>
           <h2 className="font-editorial text-[1.75rem] md:text-[2rem] mt-2 tracking-[-0.01em] text-brand-black">
-            Four moves to own the narrative
+            Four things I&rsquo;d do in the first 90 days
           </h2>
         </motion.div>
 

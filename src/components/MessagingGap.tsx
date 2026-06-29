@@ -4,19 +4,25 @@ import { motion } from "framer-motion";
 
 const comparisons = [
   {
-    current: "The AI-native software factory for regulated enterprises.",
-    potential: "Every enterprise will rebuild its software in the next two years. 8090 is the system they'll use to do it safely.",
-    note: "The ambition is massive. The tagline could reflect that scale.",
+    label: "How most people apply",
+    current: "Attach a resume. Write a cover letter. Hope the recruiter reads it.",
+    label2: "How I apply",
+    potential: "Build a production website analyzing the company, deploy it to Vercel, and send the link. This site was built entirely with Claude Code in one session.",
+    note: "I don't describe what I can do. I demonstrate it.",
   },
   {
-    current: "From business intent to production code, with full audit trail.",
-    potential: "Business leaders describe what they want. AI builds it. Every decision is documented. That's not a feature — it's a new paradigm.",
-    note: "The audit trail isn't a compliance checkbox. It's the entire competitive moat.",
+    label: "What most operators know about AI",
+    current: "They've tried ChatGPT. Maybe Copilot. They read the newsletters and nod along at conferences.",
+    label2: "What I know about AI",
+    potential: "I ship production Next.js apps, automate newsletter pipelines, build SEO systems, create data dashboards, and manage deployments — all through Claude Code, every single day.",
+    note: "The difference between 'AI-curious' and 'AI-native' is measured in commits.",
   },
   {
-    current: "Purpose-built applications designed around your workflows.",
-    potential: "The era of adapting your business to off-the-shelf software is over. 8090 builds software that adapts to you.",
-    note: "Chamath's vision of business leaders 'in the driver's seat' could become the brand voice.",
+    label: "Typical GTM hire",
+    current: "Strong in one lane — marketing OR sales OR comms OR product. Needs the rest of the team built around them.",
+    label2: "What I offer",
+    potential: "Product sense from building. Marketing chops from growing ValueAddVC. Sales instinct from 16 years of angel investing. Comms DNA from growing up in tech PR. All amplified by AI.",
+    note: "8090 is hiring fast. A full-stack operator who can flex across functions is a force multiplier.",
   },
 ];
 
@@ -36,14 +42,14 @@ export default function MessagingGap() {
           className="mb-10"
         >
           <span className="text-[11px] font-semibold tracking-[0.12em] uppercase text-brand-blue">
-            The Gap
+            The Difference
           </span>
           <h2 className="font-editorial text-[1.75rem] md:text-[2rem] mt-2 tracking-[-0.01em] text-brand-black">
-            The product is bigger than the messaging
+            I&rsquo;m not the typical candidate
           </h2>
           <p className="text-brand-slate text-[15px] mt-2 max-w-lg">
-            8090&rsquo;s current copy is clear and accurate. But the vision behind the product
-            could speak at a much larger scale.
+            Most people talk about AI transformation. I live it.
+            Here&rsquo;s what that looks like in practice.
           </p>
         </motion.div>
 
@@ -62,11 +68,11 @@ export default function MessagingGap() {
                   <div className="flex items-center gap-1.5 mb-3">
                     <div className="w-2 h-2 rounded-full bg-brand-slate/20" />
                     <span className="text-[10px] font-semibold tracking-[0.1em] uppercase text-brand-slate">
-                      8090.ai today
+                      {item.label}
                     </span>
                   </div>
                   <p className="text-sm text-brand-slate leading-relaxed font-medium">
-                    &ldquo;{item.current}&rdquo;
+                    {item.current}
                   </p>
                 </div>
 
@@ -74,11 +80,11 @@ export default function MessagingGap() {
                   <div className="flex items-center gap-1.5 mb-3">
                     <div className="w-2 h-2 rounded-full bg-brand-cyan" />
                     <span className="text-[10px] font-semibold tracking-[0.1em] uppercase text-brand-slate">
-                      What it could say
+                      {item.label2}
                     </span>
                   </div>
                   <p className="text-sm text-brand-black leading-relaxed font-medium">
-                    &ldquo;{item.potential}&rdquo;
+                    {item.potential}
                   </p>
                 </div>
               </div>

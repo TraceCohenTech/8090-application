@@ -3,17 +3,17 @@
 import { motion } from "framer-motion";
 
 const currentItems = [
-  { text: "AI-native SDLC", sub: "Full development lifecycle" },
-  { text: "Audit trail built in", sub: "Compliance by design" },
-  { text: "EY partnership", sub: "Enterprise validation" },
-  { text: "Self-serve + enterprise", sub: "Two-track GTM" },
+  { text: "PR & comms background", sub: "Strategic narrative, category creation" },
+  { text: "Angel investor network", sub: "16 years, dozens of companies" },
+  { text: "Content & audience builder", sub: "400+ posts, newsletters, SEO" },
+  { text: "Enterprise sales instinct", sub: "C-suite positioning & procurement" },
 ];
 
 const nextItems = [
-  { text: "Category definer", sub: "Name and own 'AI-native SDLC'" },
-  { text: "Executive audience", sub: "CTO/COO/CFO messaging" },
-  { text: "Thought leadership platform", sub: "Voice of enterprise AI transformation" },
-  { text: "Competitive moat narrative", sub: "Compliance as superpower, not feature" },
+  { text: "AI-native builder", sub: "Ships production code daily with Claude Code" },
+  { text: "Full-stack GTM operator", sub: "Product, marketing, sales, biz dev" },
+  { text: "Data storytelling", sub: "Viral dashboards & market intelligence" },
+  { text: "8090 power user in waiting", sub: "Already lives in the AI-native SDLC" },
 ];
 
 const fadeUp = {
@@ -32,10 +32,10 @@ export default function CurrentVsNext() {
           className="mb-10"
         >
           <span className="text-[11px] font-semibold tracking-[0.12em] uppercase text-brand-blue">
-            The Evolution
+            The Full Picture
           </span>
           <h2 className="font-editorial text-[1.75rem] md:text-[2rem] mt-2 tracking-[-0.01em] text-brand-black">
-            Where the story could go next
+            Traditional strengths, amplified by AI
           </h2>
         </motion.div>
 
@@ -50,7 +50,7 @@ export default function CurrentVsNext() {
             <div className="flex items-center gap-2 mb-6">
               <div className="w-1.5 h-1.5 rounded-full bg-brand-cyan" />
               <span className="text-[11px] font-semibold tracking-[0.1em] uppercase text-brand-slate">
-                What 8090 already does well
+                Foundation
               </span>
             </div>
             <div className="space-y-3.5">
@@ -72,7 +72,7 @@ export default function CurrentVsNext() {
             <div className="flex items-center gap-2 mb-6">
               <div className="w-1.5 h-1.5 rounded-full bg-brand-blue" />
               <span className="text-[11px] font-semibold tracking-[0.1em] uppercase text-white/80">
-                Where the messaging could expand
+                AI Multiplier
               </span>
             </div>
             <div className="space-y-3.5">

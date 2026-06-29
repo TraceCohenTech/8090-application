@@ -4,20 +4,20 @@ import { motion } from "framer-motion";
 
 const credentials = [
   {
-    label: "Tech PR roots",
-    detail: "Parents built one of the largest tech PR agencies in the industry. Strategic communications is in my DNA. I grew up watching how the right narrative transforms how markets understand a company.",
-  },
-  {
-    label: "Agency founder",
-    detail: "Founded and ran my own PR agency, leading comms strategy for dozens of clients across tech, finance, and consumer. Category creation, product launches, and brand positioning from the ground up.",
-  },
-  {
-    label: "16 years of angel investing",
-    detail: "Strategic communications advisor and angel investor across dozens of companies. I've seen firsthand how narrative shapes fundraising, enterprise sales, and market perception at every stage.",
-  },
-  {
     label: "AI-native operator",
-    detail: "I don't just advise on AI — I build with it daily. I use AI coding tools to ship production applications, dashboards, and content systems. I understand the product category 8090 is defining because I live in it.",
+    detail: "I use Claude Code daily to build and ship production applications — dashboards, content tools, data visualizations, marketing sites. This application site is proof. I don't talk about AI transformation. I do it.",
+  },
+  {
+    label: "Full-stack GTM",
+    detail: "Product sense from building. Marketing from growing ValueAddVC to 400+ posts. Sales instinct from 16 years of angel investing. Comms DNA from growing up in tech PR. I flex across every function because AI lets me.",
+  },
+  {
+    label: "Enterprise pattern recognition",
+    detail: "As an angel investor and advisor, I've helped dozens of companies with positioning, fundraising, go-to-market, and category creation. I know what makes regulated enterprise buyers say yes.",
+  },
+  {
+    label: "Strategic comms in my DNA",
+    detail: "Parents built one of the largest tech PR agencies in the country. I founded my own agency. Led comms strategy across fundraising, launches, repositioning, and category creation. I find the gap between what a company is and what the world understands, then close it.",
   },
 ];
 
@@ -43,25 +43,25 @@ export default function AboutTrace() {
             variants={fadeUp} transition={{ duration: 0.5 }}
           >
             <span className="text-xs font-semibold tracking-[0.12em] uppercase text-brand-cyan">
-              Who Prepared This
+              Let&rsquo;s Talk
             </span>
             <h2 className="font-editorial text-[1.75rem] md:text-[2rem] mt-2 tracking-[-0.01em] text-white">
               Trace Cohen
             </h2>
             <p className="text-white/90 text-[15px] mt-4 leading-relaxed">
-              I grew up in strategic communications. My parents built one of the largest
-              technology PR agencies in the country. I watched how the right narrative
-              could transform how markets understood a company.
+              I&rsquo;m an AI-native operator, angel investor, and content builder.
+              I use Claude Code every day to ship production applications,
+              grow audiences, and automate workflows.
             </p>
             <p className="text-white/90 text-[15px] mt-3 leading-relaxed">
-              I went on to found my own PR agency, then spent 16 years as an angel investor
-              advising portfolio companies on strategic communications — from early-stage
-              positioning to category creation to IPO narratives.
+              8090 is building the platform I wish existed for every enterprise.
+              I want to help take it to market — across product, marketing, sales,
+              biz dev, and comms. Not because I can do one of those things well,
+              but because AI lets me do all of them at once.
             </p>
             <p className="text-white/90 text-[15px] mt-3 leading-relaxed">
-              This brief is what I do: identify the gap between what a company
-              <em> is </em> and what the world <em>understands it to be</em>, then close it.
-              I want to do that for 8090.
+              Chamath said he was &ldquo;waiting for a moment like this.&rdquo;
+              So was I. Let&rsquo;s build.
             </p>
 
             <div className="flex items-center gap-4 mt-6">

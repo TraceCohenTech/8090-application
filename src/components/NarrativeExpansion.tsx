@@ -2,12 +2,12 @@
 
 import { motion } from "framer-motion";
 
-const critiques = [
+const roles = [
   {
     number: "01",
-    label: "Expand beyond the developer audience",
+    label: "Product: I build what I pitch",
     description:
-      "8090's product serves CTOs, COOs, and business leaders who define what gets built in plain English. But the current messaging still leads with technical concepts. There's an enormous opportunity to speak directly to the executives who sign enterprise contracts.",
+      "I don't mock up wireframes and hand them off. I use Claude Code to build full production apps — dashboards, automation pipelines, content tools, data visualizations. I've shipped 45+ projects this way. I understand 8090's product because I live in the AI-native SDLC every day.",
     icon: (
       <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
         <path d="M6 7l3 3-3 3M11 13h3" stroke="#3B82F6" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
@@ -17,9 +17,9 @@ const critiques = [
   },
   {
     number: "02",
-    label: "Own the 'AI-native SDLC' category",
+    label: "Marketing & Content: audience-first growth",
     description:
-      "No one else is building a complete control plane for AI-assisted software development in regulated industries. 8090 has the chance to name and define this category before incumbents like ServiceNow, Atlassian, or GitHub try to claim it with bolt-on features.",
+      "I run ValueAddVC.com with 400+ blog posts, automated newsletters, SEO pipelines, and viral data dashboards — all built and maintained with AI. I know how to turn technical depth into content that drives traffic, trust, and inbound leads at scale.",
     icon: (
       <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
         <rect x="2" y="2" width="6" height="6" rx="1" stroke="#3B82F6" strokeWidth="1.5"/>
@@ -31,9 +31,9 @@ const critiques = [
   },
   {
     number: "03",
-    label: "Lead with the compliance advantage",
+    label: "Sales & Biz Dev: I speak both languages",
     description:
-      "Regulated industries can't use most AI coding tools because they lack audit trails, documentation, and oversight. 8090 solves this. That's not a feature — it's an entire moat. The narrative should make compliance the hero, not a footnote.",
+      "16 years as an angel investor means I've sat across the table from founders, CTOs, CFOs, and enterprise buyers. I understand how regulated enterprises buy software, how to navigate procurement, and how to position a product for the C-suite — not just the dev team.",
     icon: (
       <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
         <path d="M3 17V10M7 17V7M11 17V4M15 17V8M19 17V2" stroke="#3B82F6" strokeWidth="1.5" strokeLinecap="round"/>
@@ -58,15 +58,15 @@ export default function NarrativeExpansion() {
           className="mb-10"
         >
           <span className="text-[11px] font-semibold tracking-[0.12em] uppercase text-brand-blue">
-            The Opportunity
+            What I Bring
           </span>
           <h2 className="font-editorial text-[1.75rem] md:text-[2rem] mt-2 tracking-[-0.01em] text-brand-black">
-            Three ways to expand the narrative
+            Not just one function. The full operator stack.
           </h2>
         </motion.div>
 
         <div className="grid md:grid-cols-3 gap-4">
-          {critiques.map((item, i) => (
+          {roles.map((item, i) => (
             <motion.div
               key={item.number}
               initial="hidden" whileInView="visible"

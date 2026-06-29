@@ -4,34 +4,34 @@ import { motion } from "framer-motion";
 
 const items = [
   {
-    category: "Knowledge",
-    headline: "They built a living institutional knowledge graph",
-    detail: "Upload institutional knowledge once and it becomes a living knowledge graph that survives employee turnover. This solves the biggest hidden cost in enterprise software: tribal knowledge that walks out the door. Most enterprises lose millions annually to undocumented processes.",
+    category: "AI-Native",
+    headline: "I built this website with Claude Code in one session",
+    detail: "This isn't a Figma mockup or a Canva template. It's a full Next.js application with framer-motion animations, Tailwind CSS, and 14 custom React components — built, deployed to Vercel, and pushed to GitHub entirely through AI-assisted development. That's not a party trick. That's how I work every day.",
   },
   {
-    category: "Governance",
-    headline: "Every AI decision has a paper trail",
-    detail: "8090 doesn't just generate code — it documents why every decision was made, creating a full audit trail from business intent to production deployment. For regulated industries (healthcare, financial services, government), this isn't nice-to-have. It's the only way AI coding tools become usable.",
+    category: "Content",
+    headline: "I run a 400+ post content engine on ValueAddVC.com",
+    detail: "ValueAddVC.com has 400+ blog posts, 70+ routes, automated newsletter pipelines, SEO optimization systems, and viral data dashboards — all built and maintained with Claude Code. I've automated subject-line testing (5x CTR improvement), built real-time news feeds, and created content that ranks. I know how to build a content machine from scratch.",
   },
   {
-    category: "Enterprise",
-    headline: "EY is already building with them",
-    detail: "EY Americas Technology Consulting chose 8090 to 'deliver complete, commercially deployable solutions.' Not prototypes. Not demos. Production software for real enterprise clients. That validation from a Big Four firm is extraordinary signal for a Series A company.",
+    category: "Data",
+    headline: "I build viral dashboards from raw data",
+    detail: "Layoffs tracker. Tech IPO pipeline. VC performance analytics. Knicks franchise history. I scrape data, clean it, visualize it, and ship polished interactive dashboards — each one designed, built, and deployed in a single day. This is the kind of data storytelling that drives earned media and builds audience.",
   },
   {
-    category: "Leadership",
-    headline: "Chamath built this for a reason",
-    detail: "Chamath Palihapitiya didn't just invest — he co-founded. The former Facebook VP of Growth sees AI-native software development as the next platform shift. His thesis: business leaders should define software in plain English, not be hostage to development timelines and translation layers.",
+    category: "Growth",
+    headline: "I've grown audiences across every channel",
+    detail: "Twitter/X content strategy, newsletter growth (Beehiiv), SEO-driven organic traffic, social asset creation with watermarking and brand consistency. I run the full loop: create content, distribute it, measure performance, optimize, repeat. All powered by AI-automated pipelines.",
   },
   {
-    category: "Moat",
-    headline: "They're not competing with GitHub Copilot",
-    detail: "Copilot helps developers write code faster. 8090 reimagines the entire SDLC so that business leaders define what gets built, AI agents build it, and every step is documented and auditable. It's not a code completion tool. It's a control plane for a new era of software development.",
+    category: "Investing",
+    headline: "16 years of startup pattern recognition",
+    detail: "As an angel investor, I've advised dozens of companies on positioning, go-to-market, fundraising narratives, and category creation. I know what makes enterprise buyers say yes, what makes a Series A story compelling, and what separates products that win categories from products that get acquired.",
   },
   {
-    category: "Timing",
-    headline: "The regulated market is locked out of the AI revolution",
-    detail: "Healthcare, financial services, government, manufacturing — these industries can't use most AI tools because of compliance requirements. 8090 is the first platform that lets them participate safely. That's not a niche. That's the majority of enterprise software spending.",
+    category: "Comms",
+    headline: "Strategic communications is literally in my DNA",
+    detail: "My parents built one of the largest tech PR agencies in the country. I founded my own agency. I've led comms strategy for dozens of companies across fundraising, product launches, repositioning, and IPO narratives. I know how to find the gap between what a company is and what the world understands it to be, and close it.",
   },
 ];
 
@@ -51,14 +51,13 @@ export default function HiddenDepth() {
           className="mb-10"
         >
           <span className="text-[11px] font-semibold tracking-[0.12em] uppercase text-brand-blue">
-            The Depth
+            The Evidence
           </span>
           <h2 className="font-editorial text-[1.75rem] md:text-[2rem] mt-2 tracking-[-0.01em] text-brand-black">
-            What most people don&rsquo;t know about 8090
+            Don&rsquo;t take my word for it. Look at the work.
           </h2>
           <p className="text-brand-slate text-[15px] mt-2 max-w-lg">
-            Ask a CTO what 8090 does. Most can&rsquo;t answer yet.
-            That&rsquo;s 100% opportunity.
+            Every one of these is real, live, and built with AI-native workflows.
           </p>
         </motion.div>
 
@@ -104,8 +103,8 @@ export default function HiddenDepth() {
           transition={{ delay: 0.4, duration: 0.5 }}
           className="mt-6 text-sm text-brand-slate max-w-lg"
         >
-          Each of these would be a defining story at any other startup.
-          Together, they&rsquo;re an extraordinary narrative waiting to be told more loudly.
+          This is what happens when an operator goes all-in on AI tools.
+          Now imagine that operator helping 8090&rsquo;s customers see the same potential.
         </motion.p>
       </div>
     </section>
